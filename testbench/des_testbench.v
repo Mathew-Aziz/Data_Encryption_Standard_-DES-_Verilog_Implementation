@@ -165,7 +165,7 @@ module des_testbench;
     run_case(64'hAAAAAAAAAAAAAAAA, 64'h5555555555555555, 64'h343A09F9B2CB5CCA, 1'b1,
              "alternating pattern");
 
-    $display("[%0t] ALL 4 DES TEST CASES PASSED", $time);
+    $display("[%0t] ALL 5 DES TEST CASES PASSED", $time);
 
     $stop;
   end
